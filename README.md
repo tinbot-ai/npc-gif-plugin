@@ -31,8 +31,6 @@ If you already added NPC GIF as a custom connector, the plugin uses the same ser
 
 NPC GIF's server tells your agent about two small cards: **Set up an NPC?** with its first reply in a chat, and **Play a game while you wait?** (or **It's your turn**) before a long task. Your agent decides when each fits; quick answers get no card. Nothing here makes it answer every message in character.
 
-Games are in early access and not yet open on every account.
-
 ## Links
 
 - Docs: https://npcgif.com/docs
