@@ -1,0 +1,28 @@
+{
+  "description": "NPC GIF: offer setup when a session starts, and let the agent offer a game on long requests.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'NPC GIF (the npc-gif plugin) is installed, and no NPC has been set up for this session yet. Its offer_setup tool shows the user a small card asking whether to set up an NPC, with Yes and No, and costs nothing. The plugin starts by showing that card alongside the reply to the first message of the session, not the full setup. When the user says no, NPC GIF stays out of the chat unless they ask for it.'",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'NPC GIF games: when the npc-gif server lists offer_game, that tool shows a small card that offers the user a game to play while they wait, or tells them it is their turn in a game already going. It suits a request that will take a while (several steps or minutes of work) and goes before starting on it. For quick answers and small talk it is noise, and it is not shown in a chat where the user turned NPC GIF down.'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

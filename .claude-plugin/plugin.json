@@ -1,0 +1,20 @@
+{
+  "name": "npc-gif",
+  "displayName": "NPC GIF",
+  "version": "0.1.0",
+  "description": "Reply as a pixel-art NPC. Adds NPC GIF's server, skills to set it up and start games, and hooks that offer setup and a game while you wait.",
+  "author": {
+    "name": "Tinbot LLC",
+    "url": "https://npcgif.com"
+  },
+  "homepage": "https://npcgif.com/docs",
+  "repository": "https://github.com/tinbot-ai/npc-gif-plugin",
+  "license": "MIT",
+  "keywords": [
+    "npc",
+    "gif",
+    "pixel-art",
+    "games",
+    "mcp-apps"
+  ]
+}

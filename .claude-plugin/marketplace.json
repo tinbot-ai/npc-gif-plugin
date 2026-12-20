@@ -1,0 +1,15 @@
+{
+  "name": "tinbot",
+  "owner": {
+    "name": "Tinbot LLC",
+    "url": "https://npcgif.com"
+  },
+  "description": "Plugins from Tinbot.",
+  "plugins": [
+    {
+      "name": "npc-gif",
+      "source": "./",
+      "description": "Reply as a pixel-art NPC, with setup and game skills."
+    }
+  ]
+}
