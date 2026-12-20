@@ -28,10 +28,8 @@ If you already added NPC GIF as a custom connector, the plugin uses the same ser
 | `/npc-gif:setup` | Pick which NPC speaks in this chat and which features are on | Claude, Cowork, Claude Code |
 | `/npc-gif:settings` | Change the NPC or the features later in the chat | Claude, Cowork, Claude Code |
 | `/npc-gif:play-chess`, `play-checkers`, `play-tic-tac-toe`, `play-crazy-eights`, `play-go-fish`, `play-blackjack`, `play-word-duel` | Start a game you play on the board while your agent works. Type `/npc-gif:play-` and press Tab to see them all | Claude, Cowork, Claude Code |
-| Session start hook | Tells your agent NPC GIF is here, so it shows a small **Set up an NPC?** card with its first reply | Claude Code, Cowork |
-| Prompt hook | Lets your agent show **Play a game while you wait?** (or **It's your turn**) before a long task. It decides when: quick answers get no card | Claude Code, Cowork |
 
-Your agent decides when an NPC reply fits. Nothing here makes it answer every message in character.
+NPC GIF's server tells your agent about two small cards: **Set up an NPC?** with its first reply in a chat, and **Play a game while you wait?** (or **It's your turn**) before a long task. Your agent decides when each fits; quick answers get no card. Nothing here makes it answer every message in character.
 
 Games are in early access and not yet open on every account.
 
