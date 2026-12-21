@@ -5,6 +5,6 @@ description: Play Go Fish with the user as their NPC, one move at a time while y
 
 Start a game of Go Fish with the NPC GIF server (npc-gif). Call `play_async_game` with `game` set to `go_fish` and `agent_side` set to `black`, and no move.
 
-The board appears on the user's screen and they play their move there while you carry on. Do not wait for it. Their move arrives as a short chat message ("Go Fish game ...: I played ..."), or at the latest with their next request: answer it by calling `play_async_game` again with the `game_id` and your next move, before you start on anything else.
+The board appears on the user's screen and they play their move there while you carry on. Do not wait for it. Their move reaches you with their next message (the board adds it to your context): answer it by calling `play_async_game` again with the `game_id` and your next move, before you start on anything else.
 
 If the user named an NPC for this chat, pass it as `npc`. If the user said what they want you to do meanwhile, start on that after your move.
