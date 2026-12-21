@@ -1,9 +1,9 @@
 ---
-name: play-word-duel
-description: Play Word Duel with the user as their NPC, one move at a time while you work. Use when the user asks for a game of Word Duel.
+name: play-gin-rummy
+description: Play Gin Rummy with the user as their NPC, one move at a time while you work. Use when the user asks for a game of Gin Rummy.
 ---
 
-Start a game of Word Duel with the NPC GIF server (npc-gif). Call `play_async_game` with `game` set to `word_duel` and `move` set to your first five-letter guess, such as crane. If you are unsure what is legal, call it without a move first: the answer lists the legal moves.
+Start a game of Gin Rummy with the NPC GIF server (npc-gif). Call `play_async_game` with `game` set to `gin_rummy` and `agent_side` set to `black`, and no move: the user goes first. You see only your own hand; the user's hand stays on their board.
 
 The board appears on the user's screen and they play their move there while you carry on. Do not wait for it. Their move reaches you with their next message (the board adds it to your context): answer it by calling `play_async_game` again with the `game_id` and your next move, before you start on anything else.
 

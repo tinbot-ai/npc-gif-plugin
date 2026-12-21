@@ -1,9 +1,9 @@
 ---
-name: play-crazy-eights
-description: Play Crazy Eights with the user as their NPC, one move at a time while you work. Use when the user asks for a game of Crazy Eights.
+name: play-reversi
+description: Play Reversi with the user as their NPC, one move at a time while you work. Use when the user asks for a game of Reversi (Othello).
 ---
 
-Start a game of Crazy Eights with the NPC GIF server (npc-gif). Call `play_async_game` with `game` set to `crazy_eights` and `agent_side` set to `black`, and no move.
+Start a game of Reversi with the NPC GIF server (npc-gif). Call `play_async_game` with `game` set to `reversi` and `move` set to your opening move, such as c4. You play black and move first. If you are unsure what is legal, call it without a move first: the answer lists the legal moves.
 
 The board appears on the user's screen and they play their move there while you carry on. Do not wait for it. Their move reaches you with their next message (the board adds it to your context): answer it by calling `play_async_game` again with the `game_id` and your next move, before you start on anything else.
 
