@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up NPC GIF for this chat - pick which NPC speaks and which features (questions, decisions, games) are on. Use when the user asks to set up an NPC or to start using NPC GIF.
+description: Set up NPC GIF for this chat - pick which NPC speaks and which features (interactions and games) are on. Use when the user asks to set up an NPC or to start using NPC GIF.
 ---
 
 Call the `onboarding` tool of the NPC GIF server (npc-gif). It shows a panel where the user picks the NPC that speaks in this chat and switches features on or off.
