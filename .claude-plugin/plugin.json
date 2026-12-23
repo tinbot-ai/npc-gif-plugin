@@ -1,7 +1,7 @@
 {
   "name": "npc-gif",
   "displayName": "NPC GIF",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Reply as a pixel-art NPC. Adds NPC GIF's server and skills to set it up, change it, and start a game to play while Claude works.",
   "icon": ".claude-plugin/icon.png",
   "author": {

@@ -1,23 +1,12 @@
 # NPC GIF for Claude
 
-Reply as a pixel-art NPC. This plugin connects Claude to [NPC GIF](https://npcgif.com), so your agent can answer in character with an animated NPC, ask you questions with buttons, and play a game with you while it works.
+Reply as a pixel-art NPC. This plugin connects Claude to NPC GIF, so your agent can answer in character with an animated NPC, ask you questions with buttons, and play a game with you while it works.
 
-You need an NPC GIF account (free at [npcgif.com](https://npcgif.com)) with at least one NPC. The plugin signs in with your account; there is no key to paste.
+You need an NPC GIF account (a free one works) with at least one NPC. The plugin signs in with your account.
 
-## Install
+## Get started
 
-**Claude Code**
-
-```
-/plugin marketplace add tinbot-ai/npc-gif-plugin
-/plugin install npc-gif@tinbot
-```
-
-Then type `/mcp`, pick **npc-gif** and sign in.
-
-**Claude (web, desktop and mobile) and Cowork**
-
-Open **Customize → Plugins**, choose **Add → Add marketplace**, enter `tinbot-ai/npc-gif-plugin`, and install **NPC GIF**. Connect its server from the plugin's page and sign in.
+Find **NPC GIF** in Claude's plugin directory and add it, then connect its server from the plugin's page and sign in. It works in Claude on the web, desktop and mobile, in Cowork and in Claude Code.
 
 If you already added NPC GIF as a custom connector, the plugin uses the same server: you get one set of tools, not two.
 
@@ -31,11 +20,9 @@ If you already added NPC GIF as a custom connector, the plugin uses the same ser
 
 Everything starts with you: ask for an NPC, a question with buttons or a game, or use a command above. If you ask for a game without naming one, a small card lets you pick, or takes you back to a game where it's your turn. Nothing here makes your agent answer every message in character.
 
-## Links
+## More
 
-- Docs: https://npcgif.com/docs
-- Pricing and limits: https://npcgif.com/pricing
-- Privacy: https://npcgif.com/privacy
+The docs, pricing and privacy policy are on the NPC GIF website, linked from the plugin's page.
 
 ## License
 
