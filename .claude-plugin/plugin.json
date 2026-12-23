@@ -1,8 +1,8 @@
 {
   "name": "npc-gif",
   "displayName": "NPC GIF",
-  "version": "0.2.6",
-  "description": "Reply as a pixel-art NPC. Adds NPC GIF's server and skills to set it up, change it, and start a game to play while Claude works.",
+  "version": "0.2.7",
+  "description": "Reply as a pixel-art NPC. Adds NPC GIF's server and skills to set it up, change it, and start a game to play while Claude works. When you ask, its tools save, replace or permanently delete notes an NPC keeps, and save game moves.",
   "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "Tinbot LLC",
