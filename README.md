@@ -29,7 +29,7 @@ The plugin connects to the NPC GIF server. These are all the things its tools ca
 | Save | `play_async_game` | Starts a game and saves the moves. |
 | Share by link | `speak`, `ask`, `play_async_game` | These can return a link to a GIF on the NPC GIF website. Anyone who has that link can see the GIF and read its line. |
 
-The other tools only read or show things: `list_npcs`, `invite_npc` and `suggest`. The game cards also start games and save your moves when you play on them.
+The other tools only read or show things: `list_npcs`, `session_onboarding` and `suggest`. The game cards also start games and save your moves when you play on them.
 
 - **Send:** a button you press on a card, such as an answer or Nudge in a game, can post your choice in the same chat. No tool sends email or messages to other people.
 - **Delete:** no tool can delete anything.
